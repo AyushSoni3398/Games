@@ -35,16 +35,33 @@ Those are the kinds of questions you should be able to answer about your own wor
 - Improve documentation or fix platform-specific issues.
 Note: Keep each contribution focused. If you spot an unrelated problem while working on an issue, open a separate issue for it.
 
-## Commit, Branch Naming and Commit naming convention
-Use a short, lowercase branch name with hyphens between words. Start each commit message with the type of change and describe what it does.
-Change	Branch	Commit message
-Feature	feature/snake-pause	feat: Add a pause key to Snake
-Bug fix	fix/connect-four-full-column	fix: Preserve the turn when a column is full
-Refactoring	refactor/board-validation	refactor: Extract Board::isValidMove
-Tests	test/diagonal-wins	test: Cover both diagonal wins in Connect Four
-Documentation	docs/snake-controls	docs: Document Snake controls
-ALERT: Avoid messages like fix stuff or updated code. I should be able to tell what changed from the commit history.
+## Branch Names and Commit Messages
 
+### Branch Naming Convention
+
+Use lowercase letters and hyphens between words.
+
+| Type | Format | Example |
+| --- | --- | --- |
+| Feature | `feature/<short-description>` | `feature/snake-pause` |
+| Bug fix | `fix/<short-description>` | `fix/connect-four-full-column` |
+| Refactoring | `refactor/<short-description>` | `refactor/board-validation` |
+| Testing | `test/<short-description>` | `test/diagonal-wins` |
+| Documentation | `docs/<short-description>` | `docs/snake-controls` |
+
+### Commit Naming Convention
+
+Use clear and concise commit messages in the following format:
+
+- `feat: Add pause functionality to Snake`
+- `fix: Prevent invalid moves from consuming a turn in Connect Four`
+- `refactor: Separate collision detection from rendering`
+- `test: Cover diagonal win conditions in Connect Four`
+- `docs: Document keyboard controls for Tetris`
+
+> [!IMPORTANT]
+> Avoid vague commit messages like `fix stuff`, `updated code` or `changes`.
+> I should be able to understand what you changed just by looking at the commit history.
 ## Coding Standards
 - Use C++17 and follow the style of the files you're editing.
 - Give each game its own namespace. Several games define classes like Board, Player and Ground. Avoid using namespace directives in headers.
