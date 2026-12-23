@@ -1,7 +1,8 @@
 # Contributing to Games
 Thanks for taking the time to contribute! If you're learning C++ and want to work on a game, you're welcome here. You don't need to understand the entire codebase to pick up an issue, however I do expect you to understand the code you submit.
 
-If you're stuck, tell me what you tried and where you got confused. I'll be more than happy to walk you through the logic.
+If you're stuck, tell me what you tried and where you got confused. I'll be more than happy to walk you through the logic. All in-depth technical discussions will happen on my personal discord server.
+Discord server invite link - https://discord.gg/XY6kS2FAk
 
 ## Table of Contents
 - Getting Started
